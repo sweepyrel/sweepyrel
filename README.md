@@ -77,20 +77,17 @@ First-author paper published in IEEE Conference Proceedings, SIML 2026.
   </a>
 </p>
 
+<h3 align="center">🐈 A Little Game Break?</h3>
+
 <p align="center">
-  <i>You've reached the end of my profile... but the adventure doesn't end here!</i>
+  Help my little cat survive the endless run!
 </p>
 
 <p align="center">
   <a href="https://sweepyrel.github.io/sweepyrel/">
-    <img src="https://img.shields.io/badge/🐾_Explore_My_Little_World-FFC5DC?style=for-the-badge&logo=github&logoColor=70465D" />
+    <img src="https://img.shields.io/badge/▶_PLAY_CAT_RUN!-F8D7E8?style=for-the-badge&logoColor=70465D" />
   </a>
 </p>
 
 <p align="center">
-  <sub>Follow the pawprints and discover my little world ✧</sub>
-</p>
-
-<p align="center">
-  <sub>made with love ♡</sub>
-</p>
+  <sub>Press SPACE to jump. Let's see how far you can go!</sub>
