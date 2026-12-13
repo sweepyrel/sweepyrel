@@ -16,20 +16,35 @@
 
 ---
 
-### 🌷 About Me
+<h3 align="left">🌷 About Me</h3>
 
+<p>
+  Hello! I'm <strong>Aurelia (Orel or Rel)</strong>, a Biomedical Engineering graduate based in Bandung, Indonesia.
+</p>
 
-Hello there! u can call me **Orel or Rel** ♡
+<p>
+  I'm passionate about exploring data, developing intelligent systems, and using technology to solve real-world problems. My career interests lie in <strong>AI Engineering, Machine Learning Engineering, and Data Analytics</strong>.
+</p>
 
-I'm a Biomedical Engineering graduate from Bandung, Indonesia. I enjoy working with data, exploring new technologies, and figuring out how things work.
+<p>
+  My experience includes developing machine learning models, data processing, exploratory data analysis, and biomedical signal analysis using Python. I've worked on projects involving HRV-based stress detection, lung sound classification, and time-series forecasting.
+</p>
 
-I'm especially interested in AI/ML, Data Science, and Data Analytics, and hope to build my career in these fields.
+<h4>✧ Research Highlights</h4>
 
-I usually spend my time exploring data, working on Python projects, experimenting with machine learning, and learning new things along the way.
+<ul>
+  <li><strong>83.05% F1-score</strong> in cross-dataset HRV-based stress detection.</li>
+  <li><strong>95.95% accuracy</strong> in lung sound classification.</li>
+  <li><strong>First-author research paper</strong> published in IEEE Conference Proceedings.</li>
+</ul>
 
-I also have a research background, including a first-author paper published in IEEE Conference Proceedings.
+<p>
+  I'm always eager to learn, experiment with new technologies, and build projects that turn ideas and data into meaningful solutions.
+</p>
 
-Always curious and always learning. Thanks for stopping by!
+<p>
+  <i>Curious mind, analytical thinking, and always learning. Thanks for stopping by!</i>
+</p>
 
 ### 🎀 Tech Stack 🎀
 
