@@ -78,14 +78,19 @@ First-author paper published in IEEE Conference Proceedings, SIML 2026.
 </p>
 
 <p align="center">
-  <i>Thanks for stopping by! Hope you find something interesting here ♡</i>
+  <i>You've reached the end of my profile... but the adventure doesn't end here!</i>
 </p>
+
 <p align="center">
   <a href="https://sweepyrel.github.io/sweepyrel/">
-    <img src="https://img.shields.io/badge/Visit_My_Personal_Website-FFC5DC?style=for-the-badge&logo=github&logoColor=70465D" />
+    <img src="https://img.shields.io/badge/🐾_Explore_My_Little_World-FFC5DC?style=for-the-badge&logo=github&logoColor=70465D" />
   </a>
 </p>
 
 <p align="center">
-  <sub>made with love ✧</sub>
+  <sub>Follow the pawprints and discover my little world ✧</sub>
+</p>
+
+<p align="center">
+  <sub>made with love ♡</sub>
 </p>
