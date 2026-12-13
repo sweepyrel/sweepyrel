@@ -2,9 +2,8 @@
   <img src="https://capsule-render.vercel.app/api?type=soft&color=0:FCE4EC,50:F8D7E8,100:EADCF8&height=160&section=header&text=Aurelia%20Ardhanisa%20Putri&fontSize=30&fontColor=8F5575&animation=fadeIn&fontAlignY=45" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=3000&pause=1000&color=BD668F&center=true&vCenter=true&width=600&lines=Biomedical+Engineering+Graduate+%E2%99%A1;AI%2FML+%7C+Data+Science+%7C+Data+Analytics;Turning+data+into+meaningful+insights+%E2%9C%A7" alt="Typing SVG" />
-</p>
+<p align="center"> 
+ <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=3000&pause=1000&color=BD668F&center=true&vCenter=true&width=600&lines=hello+welcome+to+my+profile%E2%99%A1;nice%2Fto+%7C+meet+you+%E2%9C%A7" alt="Typing SVG" /> </p>
 
 <p align="center">
   <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="100" alt="Pixel-inspired cat animation" />
