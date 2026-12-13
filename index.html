@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff4f8">
+  <title>Aurelia | Little Corner of the Internet</title>
+  <style>
+    :root{--pink:#f3b7d0;--deep:#a85d82;--ink:#493844;--muted:#806d79;--paper:#fffafd;--line:#f0dce6}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:linear-gradient(145deg,#fff8fb,#fff0f6 55%,#fffafd);color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif}
+    .wrap{max-width:920px;margin:auto;padding:28px 20px 60px}
+    header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 0 34px}
+    .brand{font-weight:800;color:var(--deep);letter-spacing:.04em}
+    nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none;font-size:.92rem}nav a:hover{color:var(--deep)}
+    .hero,.panel{background:rgba(255,255,255,.78);border:1px solid var(--line);border-radius:26px;box-shadow:0 12px 36px rgba(168,93,130,.07)}
+    .hero{padding:54px 36px;text-align:center;position:relative;overflow:hidden}
+    .eyebrow{color:var(--deep);font-size:.82rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    h1{font-size:clamp(2.3rem,7vw,4.3rem);line-height:1.05;margin:14px 0;color:#70465d}
+    .typing{color:var(--deep);font-weight:750;min-height:1.7em}
+    .intro{max-width:620px;margin:18px auto;color:var(--muted);line-height:1.8}
+    .btn{display:inline-block;border:0;border-radius:999px;padding:12px 20px;background:var(--deep);color:white;text-decoration:none;font:inherit;font-weight:700;cursor:pointer;transition:transform .18s,background .18s}
+    .btn:hover{background:#91496e;transform:translateY(-2px)}
+    .cat{position:absolute;width:74px;height:74px;image-rendering:pixelated;right:24px;bottom:16px;transition:transform .12s ease-out;pointer-events:none}
+    section{margin-top:28px}.panel{padding:28px}
+    h2{margin:0 0 14px;color:#70465d;font-size:1.45rem}
+    p{line-height:1.75;color:var(--muted)}
+    .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}.chip{background:#fff0f6;border:1px solid #f4d7e5;border-radius:999px;padding:8px 12px;color:#965778;font-size:.9rem}
+    .game-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .game-box{margin-top:16px;padding:22px;border-radius:20px;background:#fff5f9;border:1px dashed #e9b9ce}
+    .progress{height:7px;background:#f2dce6;border-radius:99px;overflow:hidden;margin:14px 0 22px}.progress span{display:block;height:100%;background:#d88eb1;width:0;transition:width .25s}
+    .question{font-weight:800;color:#70465d;font-size:1.08rem;margin-bottom:14px}
+    .answers{display:grid;gap:10px}.answer{width:100%;text-align:left;background:white;color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:13px 15px;font:inherit;cursor:pointer}
+    .answer:hover:not(:disabled){border-color:#d88eb1;background:#fffafd}.answer:disabled{cursor:default;opacity:1}
+    .answer.correct{border-color:#8fbd9b;background:#f2fbf4}.answer.wrong{border-color:#dfa0a0;background:#fff5f5}
+    .feedback{min-height:48px;color:var(--muted);line-height:1.6;margin:14px 0 8px}
+    .game-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .small{font-size:.86rem;color:#9a8290}.result{text-align:center;padding:8px}.result .score{font-size:2.7rem;font-weight:900;color:var(--deep)}
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.project{border:1px solid var(--line);border-radius:17px;padding:16px;background:#fff}
+    footer{text-align:center;padding:34px 10px 0;color:#a18c98;font-size:.88rem}
+    @media(max-width:600px){header{align-items:flex-start;flex-direction:column}.hero{padding:42px 20px 78px}.cat{width:58px;height:58px;right:14px}.panel{padding:22px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">orel.exe</div>
+    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#interests">Interests</a><a href="#game">Mini game</a><a href="#projects">Projects</a></nav>
+  </header>
+
+  <main>
+    <div class="hero" id="home">
+      <div class="eyebrow">welcome to my little corner</div>
+      <h1>Hi, I'm Aurelia.</h1>
+      <div class="typing" id="typing">Exploring AI/ML</div>
+      <p class="intro">A Biomedical Engineering graduate from Bandung, Indonesia. I enjoy exploring data, building things with Python, and discovering how technology can solve real-world problems.</p>
+      <a class="btn" href="#game">Play a little game</a>
+      <svg class="cat" id="pixelCat" viewBox="0 0 16 16" aria-label="Pixel cat" role="img" shape-rendering="crispEdges">
+        <path fill="#6c5261" d="M2 2h3v2h6V2h3v4h1v7h-2v1H3v-1H1V6h1z"/>
+        <path fill="#f4c2d7" d="M3 4h2v2h6V4h2v3h1v5H2V7h1z"/>
+        <path fill="#493844" d="M4 7h2v2H4zm6 0h2v2h-2zM6 10h4v1H6z"/>
+        <path fill="#d88eb1" d="M7 9h2v1H7zM1 8h1v1H1zm13 0h1v1h-1z"/>
+      </svg>
+    </div>
+
+    <section class="panel" id="about">
+      <h2>A little about me</h2>
+      <p>I'm Aurelia, but you can call me Orel or Rel. My background is in Biomedical Engineering, and I'm currently working toward a career in <strong>AI/ML, Data Science, and Data Analytics</strong>.</p>
+      <p>I like learning by doing: exploring datasets, experimenting with machine learning, creating visualizations, and turning ideas into small projects. I also have a research background, including a first-author paper published in IEEE Conference Proceedings.</p>
+    </section>
+
+    <section class="panel" id="interests">
+      <h2>Things I like exploring</h2>
+      <div class="chips"><span class="chip">AI & Machine Learning</span><span class="chip">Data Science</span><span class="chip">Data Analytics</span><span class="chip">Python</span><span class="chip">Biomedical Data</span><span class="chip">Research</span></div>
+    </section>
+
+    <section class="panel" id="game">
+      <div class="game-head"><h2>A tiny game about me</h2><span class="small">3 questions · no pressure</span></div>
+      <p>Let's see if you can guess a few things about my journey. Pick an answer to meet the little pixel cat!</p>
+      <div class="game-box">
+        <div class="game-head"><strong id="counter">Question 1 of 3</strong><span class="small" id="scoreLabel">Cats found: 0</span></div>
+        <div class="progress"><span id="progress"></span></div>
+        <div id="quiz">
+          <div class="question" id="question">What did I graduate in?</div>
+          <div class="answers" id="answers"></div>
+          <div class="feedback" id="feedback" aria-live="polite"></div>
+          <div class="game-actions"><span class="small">Hint: it's where technology meets healthcare.</span><button class="btn" id="next" hidden>Next question</button></div>
+        </div>
+        <div class="result" id="result" hidden>
+          <div class="score" id="finalScore">3/3</div>
+          <h3>You found all the little clues!</h3>
+          <p>Thanks for playing and getting to know me. Feel free to explore my projects below.</p>
+          <button class="btn" id="restart">Play again</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="projects">
+      <h2>Some things I've worked on</h2>
+      <div class="projects">
+        <article class="project"><strong>HRV Stress Detection</strong><p>Exploring machine learning for cross-dataset stress detection using heart rate variability features.</p></article>
+        <article class="project"><strong>Lung Sound Classification</strong><p>Biomedical signal processing and machine learning research, published in IEEE Conference Proceedings.</p></article>
+        <article class="project"><strong>Time-Series Forecasting</strong><p>Working with time-series data, baseline models, forecasting approaches, and evaluation.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer>Made with curiosity, a little pink, and one pixel cat.</footer>
+</div>
+<script>
+  const phrases = ["Exploring AI/ML","Learning Data Science","Growing in Data Analytics","Building with Python"];
+  let phraseIndex=0, charIndex=0, deleting=false;
+  const typing=document.getElementById("typing");
+  function typeLoop(){
+    const phrase=phrases[phraseIndex];
+    charIndex += deleting ? -1 : 1;
+    typing.textContent=phrase.slice(0,charIndex);
+    let delay=deleting?45:85;
+    if(!deleting && charIndex===phrase.length){deleting=true;delay=1200}
+    else if(deleting && charIndex===0){deleting=false;phraseIndex=(phraseIndex+1)%phrases.length;delay=350}
+    setTimeout(typeLoop,delay);
+  }
+  typeLoop();
+
+  const cat=document.getElementById("pixelCat");
+  document.addEventListener("pointermove",e=>{
+    if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+    const r=cat.getBoundingClientRect(), cx=r.left+r.width/2, cy=r.top+r.height/2;
+    const dx=e.clientX-cx, dy=e.clientY-cy;
+    cat.style.transform=`translate(${Math.max(-9,Math.min(9,dx*.035))}px,${Math.max(-7,Math.min(7,dy*.035))}px)`;
+  });
+
+  const questions=[
+    {q:"What did I graduate in?",a:["Biomedical Engineering","Computer Science","Information Systems"],correct:0,why:"That's right! My degree is in Biomedical Engineering from Telkom University."},
+    {q:"Which career areas am I working toward?",a:["AI/ML, Data Science & Data Analytics","Graphic Design & Animation","Finance & Marketing"],correct:0,why:"Yes! I'm interested in building my career across AI/ML, Data Science, and Data Analytics."},
+    {q:"Which tool do I use for Python projects?",a:["Jupyter Notebook","Photoshop","AutoCAD"],correct:0,why:"Correct! Jupyter Notebook is one of my go-to tools for Python-based work."}
+  ];
+  let current=0, score=0, answered=false;
+  const $=id=>document.getElementById(id);
+  function render(){
+    answered=false;
+    $("counter").textContent=`Question ${current+1} of ${questions.length}`;
+    $("scoreLabel").textContent=`Cats found: ${score}`;
+    $("progress").style.width=`${current/questions.length*100}%`;
+    $("question").textContent=questions[current].q;
+    $("feedback").textContent="";
+    $("next").hidden=true;
+    $("answers").innerHTML="";
+    questions[current].a.forEach((answer,i)=>{
+      const b=document.createElement("button");b.className="answer";b.textContent=answer;
+      b.addEventListener("click",()=>choose(i));$("answers").appendChild(b);
+    });
+  }
+  function choose(index){
+    if(answered)return;answered=true;
+    const q=questions[current], buttons=[...$("answers").children], correct=index===q.correct;
+    if(correct)score++;
+    buttons.forEach((b,i)=>{b.disabled=true;if(i===q.correct)b.classList.add("correct");else if(i===index)b.classList.add("wrong")});
+    $("scoreLabel").textContent=`Cats found: ${score}`;
+    $("feedback").textContent=(correct?"You got it! ":"Good try! ")+q.why;
+    $("next").textContent=current===questions.length-1?"See my result":"Next question";
+    $("next").hidden=false;
+  }
+  $("next").addEventListener("click",()=>{
+    current++;
+    if(current===questions.length){$("quiz").hidden=true;$("result").hidden=false;$("finalScore").textContent=`${score}/${questions.length}`;$("progress").style.width="100%"}
+    else render();
+  });
+  $("restart").addEventListener("click",()=>{current=0;score=0;$("quiz").hidden=false;$("result").hidden=true;render()});
+  render();
+</script>
+</body>
+</html>
