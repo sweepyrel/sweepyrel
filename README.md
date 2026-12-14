@@ -111,13 +111,15 @@
       <p><sub>Signal Processing · Feature Extraction · SVM · MATLAB</sub></p>
       <a href="https://github.com/sweepyrel/lung-sound-classification">Repository ↗</a>
     </td>
-    <td width="50%" align="center" valign="top">
-      <h4>📊 Clinical & Biomedical Analytics Dashboard</h4>
-      <p>Building an interactive dashboard to explore synthetic patient data through healthcare KPIs, filters, and visual analytics.</p>
-      <p><strong>100 Patients · 13 Visualizations · 6 Filters</strong></p>
-      <p><sub>Data Analytics · JavaScript · HTML · CSS · Chart.js</sub></p>
-      <a href="https://github.com/sweepyrel/clinical-biomedical-analytics-dashboard">Repository ↗</a>
-    </td>
+   <td width="50%" align="center" valign="top">
+  <h4>📊 Clinical & Biomedical Analytics Dashboard</h4>
+  <p>Building an interactive dashboard to explore synthetic patient data through healthcare KPIs, filters, and visual analytics.</p>
+  <p><strong>100 Patients · 13 Visualizations · 6 Filters</strong></p>
+  <p><sub>Data Analytics · JavaScript · HTML · CSS · Chart.js</sub></p>
+  <a href="https://github.com/sweepyrel/clinical-biomedical-analytics-dashboard">Repository ↗</a>
+  ·
+  <a href="https://sweepyrel.github.io/clinical-biomedical-analytics-dashboard/">Live Dashboard ↗</a>
+</td>
   </tr>
 </table>
 
